@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit Tether — Reference</title><link rel="stylesheet" href="styles.css"></head>
+<body><main><h1>Orbit Tether</h1><p class="sub">a station snake that collects supply pods along hull rails while a tether must stay oriented toward the core between thruster burns</p>
+<section class="bar"><label>Seed <input id="seed" value="OT-160"></label>
+<button id="btn-pause">Pause / Resume</button><button id="btn-step">Step</button><button id="btn-restart">Restart</button>
+<button id="btn-load">Load Trace</button></section>
+<div id="hud" class="hud"></div><canvas id="board" width="640" height="448"></canvas>
+<p>Keys: arrows / WASD to steer, Space to pause, R to restart. Paste a saved trace into the box to replay it deterministically.</p>
+<textarea id="trace" rows="3" placeholder="comma-separated direction codes 0=East 1=South 2=West 3=North"></textarea>
+<p class="status">Status: <span id="status"></span></p>
+</main><script src="engine.js"></script><script src="renderer.js"></script></body></html>

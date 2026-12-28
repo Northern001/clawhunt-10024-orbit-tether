@@ -1,0 +1,25 @@
+{
+ "mode": "tether",
+ "targetSeed": "OT-160",
+ "targetTicks": 130,
+ "obstacles": 12,
+ "foods": 12,
+ "anchors": [
+  [
+   2,
+   2
+  ],
+  [
+   17,
+   2
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   17,
+   11
+  ]
+ ]
+}

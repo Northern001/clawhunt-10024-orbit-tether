@@ -1,0 +1,1 @@
+SUMMARY: ALL PASS | mode=tether seeds=160 checks=978/978 target={"mode":"tether","seed":"OT-160","ticks":40,"score":0,"length":3,"head":[5,10],"status":"lost","failReason":"tether_orientation","eaten":0,"carried":0,"snapped":0,"portalsUsed":0,"burns":1,"water":0,"crystals":"","pulses":0}
